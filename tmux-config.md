@@ -1,8 +1,6 @@
 ## Tmux config file
 located at ~/.tmux.conf
 
-***
-
 ## Configuration
 ```
 set -g default-terminal "screen-256color"
